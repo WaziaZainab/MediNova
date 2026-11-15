@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">MediNova</title>
+  <desc id="desc">MediNova healthcare logo with a violet and navy M mark, aqua heartbeat line, and medical cross.</desc>
+  <defs>
+    <linearGradient id="mark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6558F5"/>
+      <stop offset="1" stop-color="#101A38"/>
+    </linearGradient>
+    <linearGradient id="nova" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6558F5"/>
+      <stop offset="1" stop-color="#4932D8"/>
+    </linearGradient>
+    <linearGradient id="aqua" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38D9C5"/>
+      <stop offset="1" stop-color="#18BFCB"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(28 34)">
+    <path d="M20 222V72c0-15 18-22 29-11l75 76 75-76c11-11 29-4 29 11v150c0 17-13 30-30 30s-30-13-30-30V139l-44 45-44-45v83c0 17-13 30-30 30s-30-13-30-30Z" fill="url(#mark)"/>
+    <path d="M17 191h53l20-31 22 61 22-91 19 61h58" fill="none" stroke="url(#aqua)" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M176 19v43m-22-21h44" stroke="#38D9C5" stroke-width="13" stroke-linecap="round"/>
+  </g>
+  <g font-family="Inter, Poppins, Arial, sans-serif" font-weight="750">
+    <text x="310" y="178" font-size="112" fill="#101A38">Medi</text>
+    <text x="585" y="178" font-size="112" fill="url(#nova)">Nova</text>
+  </g>
+  <path d="M316 218h75m438 0h55" stroke="#6558F5" stroke-width="4" stroke-linecap="round"/>
+  <text x="405" y="231" font-family="Inter, Arial, sans-serif" font-size="29" letter-spacing="4" fill="#53617D">Modern Care. Connected to You.</text>
+</svg>
