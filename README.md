@@ -1,59 +1,151 @@
-<div align="center">
-  
-# PRESCRIPTO 👨‍⚕️🏥🤒
-</div>
+# MediNova 🏥
 
-This full stack appointment booking system can be used by a doctor or a hospital. Because in this project I have created 3 level of authentication. 1st one is for Patients, so that patient can login on the website, book appointment with doctor and manage the booked appointment. 2nd one is doctor login, so that doctor can login and check the appointment and their earning. Doctor can update their profile also from dashboard. 3rd one is Admin Dashboard where admin can manages the appointment and admin can also manage the doctor profile.
+### Modern Care. Connected to You.
 
-<br/><hr/><br/>
+MediNova is a full-stack doctor appointment booking platform designed to simplify healthcare access by connecting patients, doctors, and administrators through a unified digital platform.
 
-<div align="center">
+The platform provides dedicated interfaces for patients, doctors, and administrators, making appointment scheduling and healthcare management more convenient and organized.
 
-## LIVE - DEMO 🌐
-  
-**UI** 👉 [LINK](https://prescripto-frontend-lovat.vercel.app)
+## ✨ Key Features
 
-**Admin Dashboard** 👉 [LINK](https://prescripto-admin-beta.vercel.app)
-</div>
+### 👤 Patient Portal
+- User registration and secure login.
+- Browse doctors by specialization.
+- View doctor profiles and availability.
+- Book doctor appointments.
+- Manage and cancel appointments.
+- View and update personal profile.
 
-<br/><hr/><br/>
+### 🩺 Doctor Dashboard
+- Dedicated doctor authentication.
+- View scheduled appointments.
+- Manage appointment status.
+- Track earnings.
+- Update professional profile.
 
-<div align="center">
+### 🛡️ Admin Dashboard
+- Dedicated admin authentication.
+- Manage doctor profiles.
+- Add new doctors.
+- View and manage all appointments.
+- Monitor platform activity through dashboard statistics.
 
-# User Dashboard 👤:
-![UI](https://github.com/user-attachments/assets/f953ae81-7cc8-4b6b-8101-c3aa47d0aada)
+## 🛠️ Tech Stack
 
-<br /><hr /><br />
+| Category | Technologies |
+|---|---|
+| Frontend | React.js, Vite |
+| Styling | Tailwind CSS |
+| Backend | Node.js, Express.js |
+| Database | MongoDB |
+| Authentication | Token-based authentication |
+| API Communication | REST APIs, Axios |
+| Media Management | Cloudinary |
+| Version Control | Git, GitHub |
 
-# Doctor Panel 🧑‍⚕️:
-![doctor-panel](https://github.com/user-attachments/assets/ed488e0a-a61a-4cb1-b95a-f19b9135f9b2)
+## 📁 Project Structure
 
-<br /><hr /><br />
+```text
+MediNova/
+│
+├── admin/                  # Admin & Doctor Dashboard
+│   ├── src/
+│   └── package.json
+│
+├── backend/                # Backend API
+│   ├── config/
+│   ├── controllers/
+│   ├── middlewares/
+│   ├── models/
+│   ├── routes/
+│   ├── server.js
+│   └── package.json
+│
+├── clientside/             # Patient Frontend
+│   ├── src/
+│   └── package.json
+│
+├── .gitignore
+├── LICENSE
+└── README.md
+```
 
-# Admin Panel 🎯:
-![admin-panel](https://github.com/user-attachments/assets/5479b3c0-0663-41ec-9fe2-17434249155c)
+## ⚙️ Getting Started
 
-</div>
+### 1. Clone the Repository
 
-<br /><hr /><br />
+```bash
+git clone https://github.com/WaziaZainab/MediNova.git
+cd MediNova
+```
 
-## Author :black_nib:
-- _[NIYIBIZI Elysée](https://linktr.ee/niyibizi_elysee)👨🏿‍💻 | [Github](https://github.com/elyse502) | [Linkedin](https://www.linkedin.com/in/niyibizi-elys%C3%A9e/) | [Twitter](https://twitter.com/Niyibizi_Elyse)._
+### 2. Install Dependencies
 
-<!--I'm [Elysée NIYIBIZI](https://elyseeniyibizi.me/) 👋
+Install dependencies separately in all three folders:
 
-A **super passionate** Rwandan **software engineer** 🤗 And a true cheese 🧀 & chocolate 🍫 lover! 😋 You can reach me at _hi {[AT]} elyseeniyibizi [{D0T}] me_ -->
+```bash
+cd backend
+npm install
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/niyibizi-elys%C3%A9e/) [![@phenrysay](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/Niyibizi_Elyse) [![pH-7](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/elyse502)
+cd ../clientside
+npm install
 
-<br /><hr /><br />
+cd ../admin
+npm install
+```
 
-## License 📝
+### 3. Configure Environment Variables
 
-This project is distributed under [MIT license](https://github.com/elyse502/prescripto/blob/main/LICENSE). Enjoy! 🎉
+Create the required `.env` files in the backend and frontend directories.
 
-<br /><br />
+Configure the database connection, API URLs, authentication secrets, and Cloudinary credentials according to the application's configuration.
 
+**Important:** Never upload environment files or private credentials to GitHub.
 
+### 4. Run the Application
 
+Start the backend:
+
+```bash
+cd backend
+node server.js
+```
+
+Start the patient frontend in a separate terminal:
+
+```bash
+cd clientside
+npm run dev
+```
+
+Start the admin dashboard in another terminal:
+
+```bash
+cd admin
+npm run dev
+```
+
+## 🎨 Project Highlights
+
+- Three-role architecture for patients, doctors, and administrators.
+- Dedicated dashboards for healthcare management.
+- Responsive user interfaces.
+- Organized backend using routes, controllers, models, and middleware.
+- Centralized database integration.
+
+## 👩‍💻 Author
+
+**Wazia Zainab**
+
+- GitHub: [@WaziaZainab](https://github.com/WaziaZainab)
+
+## 📄 License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+---
+
+<p align="center">
+  <strong>MediNova — Modern Care. Connected to You.</strong>
+</p>
 
